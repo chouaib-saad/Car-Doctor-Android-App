@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">CarDoctor</string>
+    <string name="renault_model">Renault-model ---</string>
+    <string name="immat_vehicule">IMMAT VEHICULE</string>
+    <string name="title_activity_maps">MapsActivity</string>
+    <string name="todo">TODO</string>
+    <string name="car_infos">Car infos</string>
+    <string name="todooo">TODO</string>
+    <string name="change_car">Change car</string>
+    <string name="n_chassis">N Chassis</string>
+    <string name="textview">TextView</string>
+    <string name="todod">TODO</string>
+    <string name="taffela_sousse">Taffela , Sousse</string>
+    <string name="todoc">TODO</string>
+    <string name="pl">+</string>
+    <string name="add_service">Add service</string>
+    <string name="ctodo">TODO</string>
+    <string name="cancel">Cancel</string>
+    <string name="validate">Validate</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>

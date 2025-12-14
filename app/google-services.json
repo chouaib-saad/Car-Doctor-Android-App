@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "416507399702",
+    "project_id": "cardoctor-1071f",
+    "storage_bucket": "cardoctor-1071f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:416507399702:android:473a5a56b0bb38a8acaf37",
+        "android_client_info": {
+          "package_name": "com.example.cardoctor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLdCS6PXYUbB0FI8aedqh2PslQ-pxMDBw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

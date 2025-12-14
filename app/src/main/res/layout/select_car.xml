@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".SelectCar">
+
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guide_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.08"/>
+
+
+    <ImageView
+        android:id="@+id/return_row"
+        android:layout_width="35sp"
+        android:layout_height="wrap_content"
+        android:src="@drawable/return_row"
+        android:layout_margin="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/top_components_view"
+        android:layout_width="match_parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/guide_view"
+        android:orientation="vertical"
+        android:layout_height="wrap_content">
+
+
+
+
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:fontFamily="@font/poppins_semibold"
+        android:textSize="20sp"
+        android:text="Which car do you want to repair?"
+        android:textColor="@color/text_violet"/>
+
+
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/dropDownMenu"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            app:hintTextColor="@color/grey"
+            android:layout_marginHorizontal="8dp"
+            app:endIconTint="@color/grey"
+            app:layout_constraintTop_toBottomOf="@id/title"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:tint="@color/grey"
+            app:hintEnabled="true"
+            android:textColorHint="@color/grey"
+            android:hint="Select Manufacture"
+            app:boxStrokeWidth="1dp"
+            app:boxStrokeWidthFocused="1dp"
+            app:boxStrokeColor="@color/grey">
+
+
+            <AutoCompleteTextView
+                android:id="@+id/select_manufacture"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:drawablePadding="12dp"
+                android:fontFamily="@font/poppins"
+                android:inputType="none"
+                android:paddingHorizontal="16dp"
+                android:textColor="@color/text_grey"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                tools:ignore="LabelFor" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <ScrollView
+        android:id="@+id/logo_listes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/top_components_view"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <GridLayout
+            android:id="@+id/gridLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:rowCount="9"
+            android:layout_gravity="center"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/wolsvagen" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/hundai" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/tuota" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/bmw" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/nissan" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/ford" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/skoda" />
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/porch" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/lio" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/landrover" />
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/mercedes" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/izuzu" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/gmc" />
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/jaguar" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/unkown_logo" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/kia" />
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/mazda" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/chevrolet" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/gleey" />
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/chrysler" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/dodge" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/cadillac" />
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/infiniti" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/renault" />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:src="@drawable/audi" />
+
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:padding="4dp"
+                android:background="@drawable/add"
+                android:src="@drawable/mercury" />
+
+
+
+
+            <ImageView
+                android:id="@+id/add_other"
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:background="@drawable/add"
+                android:padding="8dp"
+                app:tint="@color/grey"
+                android:clickable="false"
+                android:focusableInTouchMode="false"
+                android:focusable="false"
+                android:src="@drawable/ic_add"
+                />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:clickable="false"
+                android:focusableInTouchMode="false"
+                android:focusable="false"
+                />
+
+
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:contextClickable="false"
+                android:clickable="false"
+                android:focusableInTouchMode="false"
+                android:focusable="false"
+                />
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:clickable="false"
+                android:focusableInTouchMode="false"
+                android:focusable="false"
+                />
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="60dp"
+                android:layout_margin="8dp"
+                android:clickable="false"
+                android:focusableInTouchMode="false"
+                android:focusable="false"
+                />
+
+
+
+        </GridLayout>
+
+    </ScrollView>
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
